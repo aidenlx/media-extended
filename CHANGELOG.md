@@ -6,9 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [4.2.10] - 2026-12-08
+
 ### Fixed
 
 - Subtitles containing HTML markup now show it as plain text instead of inserting it into the page.
+
+See [changelog](https://mx.aidenlx.site/changelog/v4.2.10).
 
 ## [4.2.9] - 2026-10-09
 

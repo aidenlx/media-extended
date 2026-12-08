@@ -2,12 +2,12 @@
   "author": "AidenLx",
   "minAppVersion": "1.14.4",
   "name": "Media Extended",
-  "version": "4.2.9",
+  "version": "4.2.10",
   "authorUrl": "https://aidenlx.site",
   "fundingUrl": {
     "GitHub Sponsor": "https://github.com/sponsors/aidenlx"
   },
-  "description": "Media(Video/Audio) Playback Enhancement for Obsidian.md",
+  "description": "Enhanced video and audio playback.",
   "id": "media-extended",
   "isDesktopOnly": true,
   "versions": {
