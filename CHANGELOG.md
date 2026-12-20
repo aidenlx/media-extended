@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [4.2.14] - 2026-12-20
+
 **Bug Fixes**
 
 - Fixed subtitle rendering in audio and video players to correctly display encoded text while preserving supported WebVTT formatting.
