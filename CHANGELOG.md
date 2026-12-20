@@ -6,35 +6,50 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+**Bug Fixes**
+
+- Fixed subtitle rendering in audio and video players to correctly display encoded text while preserving supported WebVTT formatting.
+
+We recommend updating to this version, especially if you use external subtitles.
+
+## [4.2.13] - 2026-12-12
+
+**Bug Fixes**
+
+- Fixed a build issue that prevented Media Extended from loading in versions 4.2.10–4.2.12. ([#705](https://github.com/aidenlx/media-extended/issues/705))
+
+## [4.2.12] - 2026-12-11
+
+Further build compatibility fixes for Obsidian’s community plugin review process.
+
+## [4.2.11] - 2026-12-10
+
+Maintenance release to improve build compatibility with Obsidian’s community plugin scanner.
+
 ## [4.2.10] - 2026-12-08
 
-### Fixed
-
-- Subtitles containing HTML markup now show it as plain text instead of inserting it into the page.
-
-See [changelog](https://mx.aidenlx.site/changelog/v4.2.10).
+Maintenance release addressing compatibility with Obsidian’s community plugin review process.
 
 ## [4.2.9] - 2026-10-09
 
-### Fixed
+**Bug Fixes**
 
-- `Open media` now aligns with Obsidian's new tab actions, supports keyboard activation and narrow panes, and remains available when returning to an empty tab.
-
-See [changelog](https://mx.aidenlx.site/changelog/v4.2.9).
+- Fixed the **Open media** action on new tabs to match Obsidian’s native layout, support keyboard navigation and remain available when returning to an empty tab. ([#692](https://github.com/aidenlx/media-extended/issues/692))
 
 ## [4.2.8] - 2026-10-07
 
-### Changed
+**Compatibility**
 
 - Media Extended now requires Obsidian 1.14.4 or later.
-- Settings tab rebuilt on Obsidian's new settings system: every Media Extended setting can now be found from Obsidian's settings search, default subtitle languages are checked as you type and saved automatically (no Save button), and the volume, speed step, and timestamp offset settings each use a single control instead of a slider paired with a number box.
 
-### Fixed
+**Improvements**
 
-- Media Library failed to open ("Failed to open") on Obsidian 1.14.
-- Player and flip command names now appear in Chinese when Obsidian's language is set to Chinese.
+- Redesigned the settings tab to support Obsidian’s native settings search, automatic saving and improved input controls.
 
-See [changelog](https://mx.aidenlx.site/changelog/v4.2.8).
+**Bug Fixes**
+
+- Fixed Media Library failing to open on Obsidian 1.14.
+- Added missing Chinese translations for player and flip commands.
 
 ## [4.2.7] - 2026-06-07
 
@@ -46,7 +61,7 @@ See [changelog](https://mx.aidenlx.site/changelog/v4.2.8).
 - Embedded Bilibili videos now enter Bilibili's web fullscreen mode once the player opens, instead of leaving the video confined to its small default frame.
 - After plugin updates, the main daemon setup popup now clearly identifies Media Extended and explains that the daemon module is being upgraded instead of presenting it as a fresh install.
 
-See [changelog](https://mx.aidenlx.site/changelog/v4.2.6).
+See [changelog](https://mx.aidenlx.site/changelog/v4.2.7).
 
 ## [4.2.5] - 2026-05-19
 
